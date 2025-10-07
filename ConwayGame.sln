@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConwayGame", "ConwayGame\ConwayGame.csproj", "{040526B0-AB60-40BF-8923-420898B92BEB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{5B8F62E7-0185-4D41-B29B-736FE54E38DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{040526B0-AB60-40BF-8923-420898B92BEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{040526B0-AB60-40BF-8923-420898B92BEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{040526B0-AB60-40BF-8923-420898B92BEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{040526B0-AB60-40BF-8923-420898B92BEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B8F62E7-0185-4D41-B29B-736FE54E38DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B8F62E7-0185-4D41-B29B-736FE54E38DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B8F62E7-0185-4D41-B29B-736FE54E38DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B8F62E7-0185-4D41-B29B-736FE54E38DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AB5DAFA5-AC16-4F2E-9190-B24EBB3DF9B6}
+	EndGlobalSection
+EndGlobal
